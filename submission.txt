@@ -1,0 +1,1 @@
+12:47 PM: pushed the hotfix to prod via Jenkins, watched the error logs explode, and realized my weekend plans now include a 3 AM rollback.
